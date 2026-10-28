@@ -1,0 +1,10 @@
+.env
+.venv/
+venv/
+__pycache__/
+*.pyc
+exports/*
+!exports/.gitkeep
+secrets/
+*.pem
+*.key
